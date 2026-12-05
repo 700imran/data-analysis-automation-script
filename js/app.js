@@ -205,6 +205,16 @@
     if (!form.elements.consent.checked) { setMessage(ERRORS.consent_required, 'error'); form.elements.consent.focus(); return; }
 
     const data = Object.fromEntries(new FormData(form).entries());
+    const qualificationNotes = [
+      ['Data availability', data.dataAvailability],
+      ['Decision role', data.decisionRole],
+      ['Monthly sales range', data.monthlySalesRange],
+      ['Paid pilot readiness', data.pilotReadiness]
+    ].filter(([label, value]) => String(value || '').trim())
+     .map(([label, value]) => `${label}: ${String(value).trim()}`);
+    if (qualificationNotes.length) {
+      data.challenge = `${String(data.challenge || '').slice(0, 760)}\n\nQualification notes:\n${qualificationNotes.join('\n')}`.slice(0, 1200);
+    }
     const payload = { ...data, consent: true, formName: 'MarginPulse Managed Intelligence Enquiry', submittedAt: new Date().toISOString(),
       source: window.location.origin + window.location.pathname, utm_source: utm('utm_source'), utm_medium: utm('utm_medium'), utm_campaign: utm('utm_campaign') };
 
@@ -249,3 +259,5 @@
     }
   });
 })();
+
+/* MARGINPULSE-MI-UPDATE-V1: qualification answers are included in the existing Challenge field. */

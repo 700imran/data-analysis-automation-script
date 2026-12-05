@@ -19,6 +19,12 @@ All Word documents are editable templates styled using the MarginPulse navy / te
 - `12_Website_Terms_Draft.docx` — website terms draft.
 - `13_Monthly_Management_Report_Template.docx` — blank report framework; no report generated.
 - `14_Internal_Operations_Playbook.docx` — SOPs and internal controls for the full service lifecycle.
+- `15_Business_Overview.docx` — what the business is, who it serves, boundaries and a map of every document.
+- `16_Operations_SOP.docx` — step-by-step delivery procedure from enquiry to offboarding.
+- `17_Website_Lead_Handling_SOP.docx` — handling website enquiries from the Google Sheet through qualification and follow-up.
+- `18_Analysis_QA_and_Evidence_Review_SOP.docx` — review gates every report must pass before delivery.
+- `19_Data_Incident_Response_SOP.docx` — contain, assess, notify and review a data incident.
+- `20_Client_Offboarding_and_Data_Deletion_SOP.docx` — close an engagement and return or delete client data.
 
 ## Completion rules
 

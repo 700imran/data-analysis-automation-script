@@ -32,6 +32,12 @@ Client and internal documents
 - documents/12_Website_Terms_Draft.docx
 - documents/13_Monthly_Management_Report_Template.docx
 - documents/14_Internal_Operations_Playbook.docx
+- documents/15_Business_Overview.docx
+- documents/16_Operations_SOP.docx
+- documents/17_Website_Lead_Handling_SOP.docx
+- documents/18_Analysis_QA_and_Evidence_Review_SOP.docx
+- documents/19_Data_Incident_Response_SOP.docx
+- documents/20_Client_Offboarding_and_Data_Deletion_SOP.docx
 - documents/DOCUMENTS_README.md
 
 Operations
